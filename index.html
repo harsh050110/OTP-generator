@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Geeks for Geeks</title>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Geeks for Geeks</h1>
+            <h3>OTP Verification</h3>
+        </div>
+        <div class="content">
+            <button class="generateOTP" onclick="generateOTP()">Generate OTP</button>
+            <br>
+                <input type="text" class="textbox" id="verifyOTP" placeholder="Enter OTP">
+            
+            <button class="verifyOTP" onclick="verifyOTP()">Verify OTP</button>
+            <p id="message" class="message"></p>
+                        <p id="otp" class="otp"></p>
+        </div>
+    </div>
+</body>
+<script src ="script.js"></script>
+</html>
